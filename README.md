@@ -33,7 +33,7 @@ A premium, animated, scroll-driven landing-page + WooCommerce shop theme for mil
 
 ### WooCommerce Support
 - Full WooCommerce integration: shop, single product, cart, checkout, and my-account pages.
-- Premium single-product page UI: transparent product gallery, glass summary card, Anton price/title, trust badges, styled tabs, and related products.
+- Premium single-product page UI: transparent product gallery with soft glow, glass summary card, large Anton title/price, one-row quantity + add-to-cart, trust badges, pill-style tabs, and related products.
 - Cart & checkout styled with the same dark premium theme.
 - Theme declares WooCommerce support and gallery features (zoom, lightbox, slider).
 
@@ -116,9 +116,9 @@ A premium, animated, scroll-driven landing-page + WooCommerce shop theme for mil
 |-----------|--------------|--------------|
 | ![Hero Home](screenshots/hero-home.png) | ![Explore Menu](screenshots/explore-menu.png) | ![Product View](screenshots/product-view.png) |
 
-| Admin Hero Products | Customizer |
-|---------------------|------------|
-| ![Admin Hero Products](screenshots/admin-hero-products.png) | ![Customizer](screenshots/customizer.png) |
+| Tabs & Related Products | Admin Hero Products | Customizer |
+|-------------------------|---------------------|------------|
+| ![Tabs & Related Products](screenshots/product-tabs-related.png) | ![Admin Hero Products](screenshots/admin-hero-products.png) | ![Customizer](screenshots/customizer.png) |
 
 ---
 

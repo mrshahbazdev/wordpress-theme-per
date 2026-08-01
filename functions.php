@@ -11,9 +11,9 @@ add_action( 'after_setup_theme', function () {
 	add_theme_support( 'wc-product-gallery-slider' );
 } );
 
-add_action( 'woocommerce_after_add_to_cart_button', function () {
+add_action( 'woocommerce_single_product_summary', function () {
 	echo '<div class="trust-badges"><span>Free shipping</span><span>Fresh ingredients</span><span>Ready in 5 min</span></div>';
-} );
+}, 35 );
 
 add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style(
