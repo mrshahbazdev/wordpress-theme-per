@@ -33,7 +33,12 @@ A premium, animated, scroll-driven landing-page + WooCommerce shop theme for mil
 
 ### WooCommerce Support
 - Full WooCommerce integration: shop, single product, cart, checkout, and my-account pages.
-- Premium single-product page UI: transparent product gallery with soft glow, glass summary card, large Anton title/price, one-row quantity + add-to-cart, trust badges, pill-style tabs, and related products.
+- Custom single-product template (`woocommerce/content-single-product.php`) with a fresh, full-width premium layout:
+  - Large product gallery with soft glow and drop shadow.
+  - Floating glass summary card with "Back to shop", category badge, Anton title, big price, short description.
+  - Quantity + gradient Add to Cart button on one row.
+  - Icon-based trust badges.
+  - Pill-style tabs and styled related products.
 - Cart & checkout styled with the same dark premium theme.
 - Theme declares WooCommerce support and gallery features (zoom, lightbox, slider).
 
@@ -139,6 +144,8 @@ gon-snack-wp-theme/
 ├── inc/
 │   ├── customizer.php   # WordPress Customizer options
 │   └── hero-products.php# Hero Products CPT + meta box + seeding
+├── woocommerce/
+│   └── content-single-product.php  # Custom product view layout
 ├── functions.php        # Theme setup, WooCommerce support, product loader
 ├── index.php            # Animated home/landing page
 ├── page-products.php    # Custom products grid template

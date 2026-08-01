@@ -42,8 +42,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	</div>
 </header>
 
-<main id="main" class="gon-wc-main">
-	<div class="gon-container">
+<?php
+$gon_single = is_singular( 'product' );
+?>
+<main id="main" class="gon-wc-main<?php echo $gon_single ? ' gon-wc-main--single' : ''; ?>">
+	<div class="gon-container<?php echo $gon_single ? ' gon-container--wide' : ''; ?>">
 		<?php woocommerce_content(); ?>
 	</div>
 </main>
